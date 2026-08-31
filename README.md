@@ -136,8 +136,19 @@ Nossas soluções atravessam negócios, comunicação, educação, saúde, ciên
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Quanticoi&show_icons=true&hide_border=true&bg_color=00000000&title_color=22D3EE&icon_color=60A5FA&text_color=94A3B8&rank_icon=github" alt="Quântico GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Quanticoi&layout=compact&hide_border=true&bg_color=00000000&title_color=22D3EE&text_color=94A3B8&langs_count=8" alt="Most used languages" />
+<a href="https://github.com/Quanticoi?tab=repositories">
+  <img src="./assets/github-pulse.svg" width="100%" alt="Quântico engineering loop — Discover, Architect, Build, Validate and Evolve" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/REPOSITORIES-Explore-0EA5E9?style=flat-square&logo=github&logoColor=white)](https://github.com/Quanticoi?tab=repositories)
+![Focus](https://img.shields.io/badge/FOCUS-AI--Native-2563EB?style=flat-square)
+![Engineering](https://img.shields.io/badge/ENGINEERING-Production--First-7C3AED?style=flat-square)
 
 </div>
 
