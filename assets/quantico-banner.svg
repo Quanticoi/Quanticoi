@@ -1,0 +1,71 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030712"/>
+      <stop offset="0.52" stop-color="#071A33"/>
+      <stop offset="1" stop-color="#140A2E"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="92" y1="92" x2="970" y2="325" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(955 205) rotate(90) scale(190)">
+      <stop stop-color="#2563EB" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#38BDF8" stroke-opacity=".065"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="955" cy="205" r="190" fill="url(#glow)"/>
+
+  <g opacity=".55">
+    <path d="M0 332C180 270 290 390 470 322C650 254 752 296 1200 218" stroke="url(#brand)" stroke-width="1.5"/>
+    <path d="M0 360C190 300 335 408 515 344C690 282 820 314 1200 250" stroke="#22D3EE" stroke-opacity=".22"/>
+  </g>
+
+  <g transform="translate(932 205)">
+    <ellipse rx="135" ry="56" transform="rotate(18)" stroke="url(#brand)" stroke-width="2"/>
+    <ellipse rx="135" ry="56" transform="rotate(78)" stroke="url(#brand)" stroke-width="2" opacity=".78"/>
+    <ellipse rx="135" ry="56" transform="rotate(138)" stroke="url(#brand)" stroke-width="2" opacity=".58"/>
+    <circle r="42" fill="#071A33" stroke="url(#brand)" stroke-width="3"/>
+    <circle r="22" fill="#22D3EE" fill-opacity=".16"/>
+    <circle r="8" fill="#67E8F9"/>
+    <circle cx="128" cy="42" r="8" fill="#22D3EE"/>
+    <circle cx="-19" cy="-130" r="7" fill="#60A5FA"/>
+    <circle cx="-105" cy="80" r="7" fill="#C084FC"/>
+    <circle r="58" stroke="#38BDF8" stroke-opacity=".18" stroke-width="14" filter="url(#soft)"/>
+  </g>
+
+  <g fill="#67E8F9">
+    <circle cx="1090" cy="82" r="3"/>
+    <circle cx="775" cy="96" r="2"/>
+    <circle cx="1045" cy="344" r="2.5"/>
+    <circle cx="720" cy="286" r="2"/>
+  </g>
+
+  <rect x="78" y="72" width="186" height="31" rx="15.5" fill="#0EA5E9" fill-opacity=".11" stroke="#38BDF8" stroke-opacity=".38"/>
+  <circle cx="98" cy="87.5" r="5" fill="#22D3EE"/>
+  <text x="113" y="93" fill="#A5F3FC" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">AI • SOFTWARE • DATA</text>
+
+  <text x="76" y="200" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" letter-spacing="7">QUÂNTICO</text>
+  <rect x="80" y="221" width="570" height="4" rx="2" fill="url(#brand)"/>
+  <text x="79" y="266" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" letter-spacing="5">INTELIGÊNCIA EM MOVIMENTO</text>
+  <text x="79" y="309" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing=".8">Transformamos complexidade em sistemas que pensam, evoluem e geram impacto.</text>
+
+  <g transform="translate(79 346)">
+    <rect width="130" height="34" rx="17" fill="#22D3EE" fill-opacity=".09" stroke="#22D3EE" stroke-opacity=".3"/>
+    <text x="23" y="22" fill="#67E8F9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">AI-NATIVE</text>
+    <rect x="144" width="144" height="34" rx="17" fill="#3B82F6" fill-opacity=".09" stroke="#60A5FA" stroke-opacity=".3"/>
+    <text x="166" y="22" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">AGENTIC SYSTEMS</text>
+    <rect x="302" width="132" height="34" rx="17" fill="#A855F7" fill-opacity=".09" stroke="#C084FC" stroke-opacity=".3"/>
+    <text x="325" y="22" fill="#D8B4FE" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">CLOUD &amp; DATA</text>
+  </g>
+</svg>
